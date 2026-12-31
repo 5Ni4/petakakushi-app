@@ -20,7 +20,16 @@
 
 後続版の対応表は `releases/v<版番号>.json` に保存する。
 
-現在の外部公開版ver1.7.0は次のとおり。
+現在の外部公開版ver1.7.1は次のとおり。
+
+- Gitタグ: `v1.7.1`
+- 公開ソース: `96490ac6e449d13306eda9432eca94ca8299fb67`
+- Cloudflare Worker: `petakakushi-app`
+- URL: https://petakakushi-app.r524.workers.dev
+- Cloudflare Version ID: `bab350ad-bc28-44b0-8db5-cade590293a8`
+- 詳細: [ver1.7.1の記録](releases/v1.7.1.json)
+
+### 外部公開版ver1.7.0
 
 - Gitタグ: `v1.7.0`
 - 公開ソース: `2a94e83f8c4618992a454e36d00dcfd35f57c667`

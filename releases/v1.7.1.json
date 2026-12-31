@@ -1,0 +1,78 @@
+{
+  "product": "ぺたかくし",
+  "display_version": "ver1.7.1",
+  "version": "1.7.1",
+  "git_tag": "v1.7.1",
+  "source_commit": "96490ac6e449d13306eda9432eca94ca8299fb67",
+  "package_manifest_version": "1.7.1",
+  "recorded_at_utc": "2026-12-31T11:03:12.482738+00:00",
+  "change": {
+    "author_x": "@524party",
+    "old_author_x": "@R5ni4",
+    "other_features": "unchanged"
+  },
+  "hosting": {
+    "provider": "Cloudflare Workers",
+    "worker_name": "petakakushi-app",
+    "version_id": "bab350ad-bc28-44b0-8db5-cade590293a8",
+    "url": "https://petakakushi-app.r524.workers.dev",
+    "deployment_status": "succeeded",
+    "previous_version_id": "4e814681-d5a8-4eb5-830d-7f3b72ab4f9f",
+    "traffic_percentage": 100
+  },
+  "github": {
+    "repository": "https://github.com/5Ni4/petakakushi-app",
+    "branch": "main",
+    "release_branch": "work/v1.7.1"
+  },
+  "sites": {
+    "project_id": "appgprj_6a9f868ff5c08191b89670c11f8895e9",
+    "saved_version_number": 9,
+    "url": "https://petakakushi-524.r5ni4.chatgpt.site",
+    "preserved": true
+  },
+  "validation": {
+    "build": "passed: npm run build",
+    "typecheck": "passed",
+    "editor_tests": "10 passed",
+    "preview_http": "200: updated author link",
+    "deployed_http": "200: updated author link, no old author link",
+    "visual_click": "not tested"
+  },
+  "runtime": {
+    "node": ">=22.13.0",
+    "dependency_install": "npm ci",
+    "lockfile": "package-lock.json"
+  },
+  "immutable_release": true,
+  "files": {
+    "ogp.png": {
+      "sha256": "9e78fedf55028a6bce486cbd2fbdf8fd47b8b61813496447c9f052b6f4e6532e",
+      "bytes": 1197144
+    },
+    "CHANGELOG.md": {
+      "sha256": "924e45d76e9eedf5472ddd9e2aab5a2c3208893bc27738f9f7f4ec4c008f1fb5",
+      "bytes": 13079
+    },
+    "RESTORE.md": {
+      "sha256": "7ffb71bd9a6ae725fbcfb9926ff9040cf08414ef01de54d4b84a732ac460ee3a",
+      "bytes": 563
+    },
+    "source.bundle": {
+      "sha256": "54ceb148d0fe9a7728b50622d4ee54925dfb63dcb964a7e5889d91021191d038",
+      "bytes": 6990735
+    },
+    "source.tar.gz": {
+      "sha256": "09e00af09526caf5f3022985ba504d0cd0ffa44ce41d06cb4f920e523f5647bf",
+      "bytes": 6895194
+    },
+    "deployment.tar.gz": {
+      "sha256": "f24359c5ca1fb5805ecd64accb065b187c8b5042e5b8f361309202295638c369",
+      "bytes": 7331857
+    },
+    "SHA256SUMS.txt": {
+      "sha256": "411afcd72265fafac06ef5cb40d5561866f8ccd822246d2721dd2841676a8dc1",
+      "bytes": 1020
+    }
+  }
+}
